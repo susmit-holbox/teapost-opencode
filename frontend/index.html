@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TeaPost 🫧 — happy little teas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="nav__logo">🫧 TeaPost</div>
+    <div class="nav__tag">happy little teas, delivered to your door</div>
+  </header>
+
+  <section class="banner">
+    <div class="banner__blob banner__blob--1"></div>
+    <div class="banner__blob banner__blob--2"></div>
+    <div class="banner__blob banner__blob--3"></div>
+    <div class="banner__text">
+      <h1>Sip something<br><span class="wob">wonderful</span> today!</h1>
+      <p>Bright, bouncy blends picked for good mornings and cosy nights. 🌈</p>
+    </div>
+  </section>
+
+  <div class="pills" id="pills"></div>
+
+  <main class="shelf" id="shelf"></main>
+
+  <footer class="foot">made with 🍵 &amp; scaffolded by <b>Opencode</b> · TeaPost demo</footer>
+
+  <!-- floating cart bar -->
+  <div class="cartbar" id="cartbar">
+    <button class="cartbar__toggle" id="cartToggle">
+      🛒 <b id="cartCount">0</b> item(s) · <span id="cartTotalMini">$0.00</span>
+      <span class="cartbar__chev" id="chev">▲</span>
+    </button>
+    <div class="cartbar__panel" id="cartPanel">
+      <div class="cartbar__list" id="cartBody"></div>
+      <button class="checkout" id="checkout" disabled>Yay, check out! 🎉</button>
+    </div>
+  </div>
+
+  <div class="pop" id="pop"></div>
+  <script src="app.js"></script>
+</body>
+</html>
